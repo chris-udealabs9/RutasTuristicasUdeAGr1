@@ -1,0 +1,92 @@
+:root {
+    --color-encabezado: #173b62;
+    --color-azul: #1769d2;
+    --color-verde: #198754;
+}
+
+body {
+    background: #f3f5f8;
+    color: #263445;
+    min-height: 100vh;
+}
+
+.encabezado {
+    background: var(--color-encabezado);
+}
+
+.panel {
+    border: 1px solid #e1e6ed;
+    box-shadow: 0 2px 8px rgba(28, 45, 66, 0.06);
+}
+
+.panel-oscuro {
+    background: #27323d;
+    color: #fff;
+}
+
+.panel-azul {
+    background: var(--color-azul);
+    color: #fff;
+}
+
+.panel-verde {
+    background: var(--color-verde);
+    color: #fff;
+}
+
+.lista-ciudades {
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.ciudad-item {
+    border: 0;
+    border-bottom: 1px solid #edf0f3;
+    border-radius: 0 !important;
+    padding: 0.8rem 0.9rem;
+    text-align: left;
+}
+
+.ciudad-item.active {
+    background: #1769d2;
+}
+
+.fila-ruta {
+    cursor: pointer;
+}
+
+.fila-seleccionada > td {
+    background: #e5efff !important;
+}
+
+.acciones {
+    white-space: nowrap;
+}
+
+.acciones .btn + .btn {
+    margin-left: 0.2rem;
+}
+
+.descripcion-celda {
+    max-width: 190px;
+}
+
+.form-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+footer {
+    border-top: 1px solid #e3e7ec;
+    background: #fff;
+}
+
+@media (max-width: 575.98px) {
+    .acciones .btn {
+        margin-bottom: 0.2rem;
+    }
+
+    .lista-ciudades {
+        max-height: 260px;
+    }
+}
